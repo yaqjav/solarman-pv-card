@@ -1,0 +1,11 @@
+# Minimal: only the entity prefix (everything else is automatic)
+type: custom:solarman-pv-card
+prefix: deye_inverter
+---
+# Full example
+type: custom:solarman-pv-card
+prefix: deye_inverter      # entities look like sensor.deye_inverter_pv_power
+title: My solar system     # default: "Solar PV" / "Fotowoltaika"
+language: en               # pl | en; default: Home Assistant language (en for others)
+batteries: 2               # default: auto-detected from sensor.<prefix>_battery_1..8
+default_soc: 20            # fallback discharge floor (%) when the inverter exposes no program/low-SOC entities
